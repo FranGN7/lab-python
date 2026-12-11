@@ -1,0 +1,13 @@
+=== EJECUCIÓN CON 10^7 ELEMENTOS ===
+Time taken by reduction operation: 0.18201231956481934 seconds
+180 ms ± 3.47 μs per loop (mean ± std. dev. of 2 runs, 10 loops each)
+
+ 	 Computing the sum of numbers in the range [0, value): 49999995000000
+
+
+=== EJECUCIÓN CON 10^8 ELEMENTOS ===
+Time taken by reduction operation: 3.335308074951172 seconds
+2.87 s ± 5.16 ms per loop (mean ± std. dev. of 2 runs, 1 loop each)
+
+ 	 Computing the sum of numbers in the range [0, value): 4999999950000000
+
